@@ -1,0 +1,7 @@
+<!-- Triggers 2000: enumdef missing id -->
+<root ver="1.0.0">
+    <enumdef>
+        <item>feat</item>
+    </enumdef>
+    <format><enum id="1" label="Commit Type" /></format>
+</root>

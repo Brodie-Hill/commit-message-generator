@@ -1,0 +1,8 @@
+<!-- No error: Valid CMML -->
+<root ver="1.0.0">
+    <enumdef id='1'>
+        <item>feat</item>
+        <item>fix</item>
+    </enumdef>
+    <format><enum id="1" label="Commit Type" />: <txt id="desc" label="Description" /></format>
+</root>

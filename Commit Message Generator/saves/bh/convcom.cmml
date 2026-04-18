@@ -1,0 +1,17 @@
+<!--
+	CMML Template for Conventional Commits v1.0.0
+	Supports type, optional scope, description, body, and footer.
+-->
+<root ver="1.0.0">		
+	<enumdef id='1'>
+		<item>feat</item>
+		<item>fix</item>
+		<item>docs</item>
+		<item>style</item>
+		<item>refactor</item>
+		<item>perf</item>
+		<item>test</item>
+		<item>chore</item>
+	</enumdef>
+	<format><enum id='1' label="Commit Type" /><opt> (<txt id="scope" label="Scope" />)</opt>: <txt id="desc" label="Short Description" /><opt><n /><n /><txt id="body" label="Body" /></opt><opt><n /><n /><txt id="footer" label="Footer" /></opt></format>
+</root>

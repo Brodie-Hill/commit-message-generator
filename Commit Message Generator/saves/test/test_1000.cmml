@@ -1,0 +1,5 @@
+<!-- Triggers 1000: Malformed XML -->
+<root ver="1.0.0">
+    <enumdef id='1'>
+        <item>feat</item>
+    <!-- Missing closing tags, malformed -->

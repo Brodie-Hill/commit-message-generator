@@ -1,0 +1,6 @@
+<!-- Triggers 2001: enumdef empty -->
+<root ver="1.0.0">
+    <enumdef id='1'>
+    </enumdef>
+    <format><enum id="1" label="Commit Type" /></format>
+</root>

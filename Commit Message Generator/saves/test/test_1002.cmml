@@ -1,0 +1,6 @@
+<!-- Triggers 1002: Missing format -->
+<root ver="1.0.0">
+    <enumdef id='1'>
+        <item>feat</item>
+    </enumdef>
+</root>

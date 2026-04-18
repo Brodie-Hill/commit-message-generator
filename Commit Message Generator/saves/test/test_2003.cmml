@@ -1,0 +1,7 @@
+<!-- Triggers 2003: enum id doesn't exist in enumdef -->
+<root ver="1.0.0">
+    <enumdef id='1'>
+        <item>feat</item>
+    </enumdef>
+    <format><enum id="99" label="Invalid ID" /></format>
+</root>
